@@ -1,20 +1,20 @@
 {
-  "name": "svcs",
-  "package": "svcs",
-  "version": "1.0.0",
-  "title": "مكتبة svcs — مكتبة svcs للغة APL للغة APL",
-  "description": "مكتبة svcs للغة APL. كلمات عربية للغة APL تلف حزمة svcs.",
-  "entry": "svcs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "svcs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "svcs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-svcs"
+ "name": "svcs",
+ "package": "svcs",
+ "version": "1.0.0",
+ "title": "مكتبة svcs للغة APL",
+ "description": "مكتبة svcs للغة APL. كلمات عربية للغة APL تلف حزمة svcs.",
+ "entry": "svcs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "svcs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "svcs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-svcs"
 }
